@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fat2Fit Gym — Transform Your Body. Transform Your Life. | Bangalore</title>
+<meta name="description" content="Fat2Fit Gym – Bangalore's result-driven unisex fitness community. 10+ years, 10,000+ members, 99% transformation success. Join now.">
+<meta property="og:title" content="Fat2Fit Gym Bangalore">
+<meta property="og:description" content="Transform Your Body. Transform Your Life.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;500;600;700;800;900&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav id="navbar">
+  <div class="container nav-inner">
+    <a href="#hero" class="nav-logo">FAT<span>2</span>FIT</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#transformations">Results</a></li>
+      <li><a href="#plans">Plans</a></li>
+      <li><a href="#calculator">Diet Calc</a></li>
+      <li><a href="#reels">Reels</a></li>
+      <li><a href="#visit">Visit Us</a></li>
+    </ul>
+    <a href="#plans" class="nav-cta">Join Now</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobile-menu">
+  <button class="hamburger active" id="mobile-close" style="position:absolute;top:24px;right:24px">
+    <span></span><span></span><span></span>
+  </button>
+  <a href="#about" class="mobile-link">About</a>
+  <a href="#services" class="mobile-link">Services</a>
+  <a href="#transformations" class="mobile-link">Results</a>
+  <a href="#plans" class="mobile-link">Plans</a>
+  <a href="#calculator" class="mobile-link">Diet Calc</a>
+  <a href="#visit" class="mobile-link">Visit Us</a>
+  <a href="#contact" class="mobile-link">Contact</a>
+</div>
+
+<section id="hero">
+  <canvas id="hero-canvas"></canvas>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span class="hero-badge-dot"></span>
+      <span class="hero-badge-text">Bangalore's #1 Fitness Community</span>
+    </div>
+    <h1 class="hero-title">
+      Transform Your Body
+      <span>Transform Your Life</span>
+    </h1>
+    <p class="hero-sub">Bangalore's Result Driven Fitness Community</p>
+    <div class="hero-btns">
+      <button class="red-btn" onclick="openPopup('Yearly Membership','₹7999')" style="color:#0B0B0B">Join Membership →</button>
+      <a href="#visit" class="outline-btn">Visit Our Gym</a>
+    </div>
+    <div class="hero-counters">
+      <div class="counter-item">
+        <div class="counter-num" data-target="10" data-suffix="+">0+</div>
+        <div class="counter-label">Years Experience</div>
+      </div>
+      <div class="counter-item">
+        <div class="counter-num" data-target="10000" data-suffix="+">0+</div>
+        <div class="counter-label">Members Transformed</div>
+      </div>
+      <div class="counter-item">
+        <div class="counter-num" data-target="99" data-suffix="%">0%</div>
+        <div class="counter-label">Result Success Rate</div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<section id="threed">
+  <canvas id="threed-canvas"></canvas>
+  <div class="threed-overlay"></div>
+  <div class="threed-text">
+    <div class="threed-word">TRAIN HARD</div>
+    <div class="threed-word">STAY CONSISTENT</div>
+    <div class="threed-word">SEE REAL RESULTS</div>
+  </div>
+  <p class="threed-scrollhint">Powered by discipline & dedication</p>
+</section>
+
+<section id="about" class="section">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img-wrap fade-left">
+        <div class="about-img-main" style="position:relative;overflow:hidden;border-radius:8px">
+          <img id="founder-img" src="" alt="Sathya - Founder Fat2Fit Gym Bangalore" style="width:100%;height:100%;object-fit:cover;object-position:top center;display:block;border-radius:8px">
+          <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,0.7) 0%,transparent 55%);pointer-events:none"></div>
+          <div style="position:absolute;bottom:0;left:0;right:0;padding:20px 18px">
+            <p style="font-family:var(--font-d);font-size:22px;letter-spacing:3px;color:#FFD100;margin:0 0 3px">SATHYA</p>
+            <p style="font-size:11px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,0.75);margin:0 0 10px">Founder & Head Coach</p>
+            <div style="display:flex;gap:8px;flex-wrap:wrap">
+              <span style="background:rgba(255,209,0,0.2);border:1px solid rgba(255,209,0,0.5);color:#FFD100;font-size:10px;font-weight:700;letter-spacing:1px;padding:3px 10px;border-radius:2px">10K+ Members</span>
+              <span style="background:rgba(255,209,0,0.2);border:1px solid rgba(255,209,0,0.5);color:#FFD100;font-size:10px;font-weight:700;letter-spacing:1px;padding:3px 10px;border-radius:2px">10+ Years</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-badge">
+          <div class="about-badge-num">10+</div>
+          <div class="about-badge-text">Years Strong</div>
+        </div>
+      </div>
+      <div class="about-text fade-right">
+        <p class="section-label">Our Story</p>
+        <h2 class="section-title">From <span>Fat</span><br>To Fit</h2>
+        <p>Fat2Fit Gym was born from a simple yet powerful belief — that every person has the potential to transform their body, their health, and their life. Founded by Sathya in Bangalore, we've spent over a decade turning that belief into reality.</p>
+        <p>We are not just a gym. We are a community of determined individuals who show up every day, push their limits, and create the best version of themselves through discipline, training, and science-backed nutrition.</p>
+        <div class="about-stats">
+          <div class="about-stat">
+            <div class="about-stat-num">10K+</div>
+            <div class="about-stat-label">Members</div>
+          </div>
+          <div class="about-stat">
+            <div class="about-stat-num">99%</div>
+            <div class="about-stat-label">Success Rate</div>
+          </div>
+          <div class="about-stat">
+            <div class="about-stat-num">5★</div>
+            <div class="about-stat-label">Google Rating</div>
+          </div>
+          <div class="about-stat">
+            <div class="about-stat-num">7</div>
+            <div class="about-stat-label">Programs</div>
+          </div>
+        </div>
+        <div class="founder-card">
+          <div class="founder-avatar">S</div>
+          <div class="founder-info">
+            <p>Sathya</p>
+            <p>Founder & Head Coach — Fat2Fit Gym</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="container">
+    <div class="services-header fade-up">
+      <p class="section-label">What We Offer</p>
+      <h2 class="section-title">Programs Built<br>For <span>Real Results</span></h2>
+      <p class="section-sub">Expert-designed programs tailored to your body type, goals, and lifestyle.</p>
+    </div>
+  </div>
+  <div class="services-grid">
+    <div class="service-card fade-up stagger-1">
+      <div class="service-icon">🔥</div>
+      <h3 class="service-title">Weight Loss Program</h3>
+      <p class="service-desc">Structured fat-loss protocols with cardio, resistance training, and caloric strategies proven to melt fat fast.</p>
+      <div class="service-arrow">→</div>
+    </div>
+    <div class="service-card fade-up stagger-2">
+      <div class="service-icon">💪</div>
+      <h3 class="service-title">Strength & Muscle Building</h3>
+      <p class="service-desc">Progressive overload training plans designed to maximize hypertrophy and functional strength gains.</p>
+      <div class="service-arrow">→</div>
+    </div>
+    <div class="service-card fade-up stagger-3">
+      <div class="service-icon">🥗</div>
+      <h3 class="service-title">Diet & Nutrition Guidance</h3>
+      <p class="service-desc">Customized meal plans and macronutrient coaching to fuel performance and accelerate transformation.</p>
+      <div class="service-arrow">→</div>
+    </div>
+    <div class="service-card fade-up stagger-4">
+      <div class="service-icon">❤️</div>
+      <h3 class="service-title">Cardio & Endurance</h3>
+      <p class="service-desc">HIIT, steady-state, and interval training programs to boost cardiovascular health and stamina.</p>
+      <div class="service-arrow">→</div>
+    </div>
+    <div class="service-card fade-up stagger-5">
+      <div class="service-icon">🧘</div>
+      <h3 class="service-title">Flexibility & Recovery</h3>
+      <p class="service-desc">Mobility work, stretching protocols, and recovery techniques to keep your body performing at its peak.</p>
+      <div class="service-arrow">→</div>
+    </div>
+    <div class="service-card fade-up stagger-6">
+      <div class="service-icon">🏆</div>
+      <h3 class="service-title">Personal Training</h3>
+      <p class="service-desc">One-on-one coaching with certified trainers for the fastest, most accountable path to your goals.</p>
+      <div class="service-arrow">→</div>
+    </div>
+    <div class="service-card fade-up">
+      <div class="service-icon">👥</div>
+      <h3 class="service-title">Group Classes</h3>
+      <p class="service-desc">High-energy group sessions that combine community motivation with expert instruction for maximum results.</p>
+      <div class="service-arrow">→</div>
+    </div>
+  </div>
+</section>
+
+<section id="plans" class="section">
+  <div class="container">
+    <div class="plans-header fade-up">
+      <p class="section-label">Membership Plans</p>
+      <h2 class="section-title">Invest In<br><span>Your Health</span></h2>
+      <p class="section-sub">Flexible plans for every commitment level. No hidden fees, no contracts. Just results.</p>
+    </div>
+    <div class="plans-grid">
+      <div class="plan-card fade-up stagger-1">
+        <div class="plan-duration">Monthly</div>
+        <div class="plan-price"><sup>₹</sup>999</div>
+        <div class="plan-period">per month</div>
+        <ul class="plan-features">
+          <li>Full Gym Access</li>
+          <li>Locker Room</li>
+          <li>Basic Fitness Assessment</li>
+          <li>Group Classes</li>
+        </ul>
+        <button class="plan-btn" onclick="openPopup('Monthly Membership','₹999')">Join Now</button>
+      </div>
+      <div class="plan-card fade-up stagger-2">
+        <div class="plan-duration">Quarterly</div>
+        <div class="plan-price"><sup>₹</sup>2999</div>
+        <div class="plan-period">per 3 months</div>
+        <ul class="plan-features">
+          <li>Full Gym Access</li>
+          <li>Locker Room</li>
+          <li>Fitness Assessment</li>
+          <li>Group Classes</li>
+          <li>Diet Consultation (1x)</li>
+        </ul>
+        <button class="plan-btn" onclick="openPopup('Quarterly Membership','₹2999')">Join Now</button>
+      </div>
+      <div class="plan-card popular fade-up stagger-3">
+        <span class="popular-badge">Most Popular</span>
+        <div class="plan-duration">Half Yearly</div>
+        <div class="plan-price"><sup>₹</sup>4999</div>
+        <div class="plan-period">per 6 months</div>
+        <ul class="plan-features">
+          <li>Full Gym Access</li>
+          <li>Locker Room</li>
+          <li>Fitness Assessment</li>
+          <li>Group Classes</li>
+          <li>Diet Consultations (3x)</li>
+          <li>Progress Tracking</li>
+        </ul>
+        <button class="plan-btn" onclick="openPopup('Half Yearly Membership','₹4999')">Join Now</button>
+      </div>
+      <div class="plan-card fade-up stagger-4">
+        <div class="plan-duration">Yearly</div>
+        <div class="plan-price"><sup>₹</sup>7999</div>
+        <div class="plan-period">per year</div>
+        <ul class="plan-features">
+          <li>Full Gym Access</li>
+          <li>Locker Room</li>
+          <li>Full Body Assessment</li>
+          <li>Group Classes</li>
+          <li>Unlimited Diet Consults</li>
+          <li>Transformation Tracking</li>
+          <li>Priority Trainer Access</li>
+        </ul>
+        <button class="plan-btn" onclick="openPopup('Yearly Membership','₹7999')">Join Now</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="popup-overlay">
+  <div class="popup">
+    <div id="popup-form-section">
+      <div class="popup-header">
+        <h3 class="popup-title">Start Your Journey</h3>
+        <p class="popup-subtitle">Our team will contact you via phone or WhatsApp to confirm your membership.</p>
+      </div>
+      <div class="popup-body">
+        <div class="selected-plan-box">
+          <div>
+            <div class="selected-plan-label">Selected Plan</div>
+            <div class="selected-plan-value" id="selected-plan-display">Yearly Membership — ₹7999</div>
+          </div>
+          <span style="font-size:24px">🏋️</span>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">First Name</label>
+            <input type="text" class="form-input" id="f-fname" placeholder="Arjun">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Last Name</label>
+            <input type="text" class="form-input" id="f-lname" placeholder="Sharma">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Mobile Number</label>
+            <input type="tel" class="form-input" id="f-phone" placeholder="+91 98765 43210">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Age</label>
+            <input type="number" class="form-input" id="f-age" placeholder="25" min="14" max="80">
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Gender</label>
+          <div class="gender-group">
+            <button class="gender-btn active" id="g-male" onclick="setGender('Male')">Male</button>
+            <button class="gender-btn" id="g-female" onclick="setGender('Female')">Female</button>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Programme Type</label>
+          <select class="form-input" id="f-programme">
+            <option value="">Select Programme</option>
+            <option value="Weight Loss">Weight Loss</option>
+            <option value="Muscle Building">Muscle Building</option>
+            <option value="General Fitness">General Fitness</option>
+            <option value="Strength Training">Strength Training</option>
+            <option value="Personal Training">Personal Training</option>
+          </select>
+        </div>
+        <button class="submit-btn" onclick="submitForm()">Submit Request →</button>
+        <p style="font-size:11px;color:#888;text-align:center;margin-top:16px;font-family:var(--font-a)">No payment required. Our team will contact you shortly.</p>
+      </div>
+    </div>
+    <div class="success-msg" id="popup-success">
+      <div class="success-icon">✓</div>
+      <h3 class="success-title">Request Submitted!</h3>
+      <p class="success-text">Thank you for your interest in <strong>Fat2Fit Gym</strong>.<br><br>Our team will contact you shortly via phone or WhatsApp to guide you about your membership and fitness journey.<br><br>Get ready to transform! 💪</p>
+      <button class="red-btn" style="margin-top:32px;color:#0B0B0B" onclick="closePopup()">Close ✕</button>
+    </div>
+    <button class="popup-close" onclick="closePopup()">✕</button>
+  </div>
+</div>
+
+<section id="transformations" class="section">
+  <div class="container">
+    <div class="transform-header fade-up">
+      <p class="section-label">Before & After</p>
+      <h2 class="section-title">Real Fat2Fit<br><span>Transformations</span></h2>
+      <p class="section-sub">Drag the slider to reveal the transformation. Every result is real, earned through discipline and our proven system.</p>
+    </div>
+
+    <div class="transform-grid-new">
+
+      <div class="tf-card fade-up stagger-1">
+        <div class="tf-img-wrap">
+          <img src="" id="tf-img0" alt="Transformation 48kg to 63kg" loading="lazy">
+          <div class="tf-badge-row">
+            <span class="tf-badge">Before 48kg</span>
+            <span class="tf-badge after">After 63kg</span>
+          </div>
+          <div class="tf-divider-line"></div>
+          <div class="tf-divider-dot">↔</div>
+        </div>
+        <div class="tf-info">
+          <div class="tf-info-name">Muscle Gain Journey</div>
+          <div class="tf-info-stat">+15kg muscle · Strength Program</div>
+        </div>
+      </div>
+
+      <div class="tf-card fade-up stagger-2">
+        <div class="tf-img-wrap">
+          <img src="" id="tf-img1" alt="Transformation 60kg to 75kg" loading="lazy">
+          <div class="tf-badge-row">
+            <span class="tf-badge">Before 60kg</span>
+            <span class="tf-badge after">After 75kg</span>
+          </div>
+          <div class="tf-divider-line"></div>
+          <div class="tf-divider-dot">↔</div>
+        </div>
+        <div class="tf-info">
+          <div class="tf-info-name">Bulk Up Journey</div>
+          <div class="tf-info-stat">+15kg muscle · Strength Program</div>
+        </div>
+      </div>
+
+      <div class="tf-card fade-up stagger-3">
+        <div class="tf-img-wrap">
+          <img src="" id="tf-img2" alt="Transformation 61kg to 57kg" loading="lazy">
+          <div class="tf-badge-row">
+            <span class="tf-badge">Before 61kg</span>
+            <span class="tf-badge after">After 57kg</span>
+          </div>
+          <div class="tf-divider-line"></div>
+          <div class="tf-divider-dot">↔</div>
+        </div>
+        <div class="tf-info">
+          <div class="tf-info-name">Weight Loss Journey</div>
+          <div class="tf-info-stat">-4kg fat loss · Slim & Fit Program</div>
+        </div>
+      </div>
+
+      <div class="tf-card fade-up stagger-4">
+        <div class="tf-img-wrap">
+          <img src="" id="tf-img3" alt="Transformation 61kg to 57kg" loading="lazy">
+          <div class="tf-badge-row">
+            <span class="tf-badge">Before 61kg</span>
+            <span class="tf-badge after">After 57kg</span>
+          </div>
+          <div class="tf-divider-line"></div>
+          <div class="tf-divider-dot">↔</div>
+        </div>
+        <div class="tf-info">
+          <div class="tf-info-name">Body Transformation</div>
+          <div class="tf-info-stat">-4kg · General Fitness Program</div>
+        </div>
+      </div>
+
+      <div class="tf-card fade-up stagger-5">
+        <div class="tf-img-wrap">
+          <img src="" id="tf-img4" alt="Transformation 67kg to 77.6kg" loading="lazy">
+          <div class="tf-badge-row">
+            <span class="tf-badge">Before 67kg</span>
+            <span class="tf-badge after">After 77.6kg</span>
+          </div>
+          <div class="tf-divider-line"></div>
+          <div class="tf-divider-dot">↔</div>
+        </div>
+        <div class="tf-info">
+          <div class="tf-info-name">Lean Bulk Success</div>
+          <div class="tf-info-stat">+10.6kg muscle · Bulk Program</div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section id="calculator" class="section">
+  <div class="container">
+    <div class="calc-grid">
+      <div class="fade-left">
+        <p class="section-label">Free Tool</p>
+        <h2 class="calc-title">Diet &<br><span style="color:var(--red)">Calorie</span><br>Calculator</h2>
+        <p class="calc-sub">Find out exactly how many calories your body needs to maintain weight, lose fat, or build muscle. Powered by the Mifflin-St Jeor equation.</p>
+        <div class="calc-form-grid">
+          <div class="calc-input-group">
+            <label class="calc-label">Age (years)</label>
+            <input type="number" class="calc-input" id="c-age" placeholder="25" min="15" max="80">
+          </div>
+          <div class="calc-input-group">
+            <label class="calc-label">Gender</label>
+            <select class="calc-input" id="c-gender">
+              <option value="male">Male</option>
+              <option value="female">Female</option>
+            </select>
+          </div>
+          <div class="calc-input-group">
+            <label class="calc-label">Height (cm)</label>
+            <input type="number" class="calc-input" id="c-height" placeholder="175" min="140" max="220">
+          </div>
+          <div class="calc-input-group">
+            <label class="calc-label">Weight (kg)</label>
+            <input type="number" class="calc-input" id="c-weight" placeholder="70" min="30" max="250">
+          </div>
+        </div>
+        <div class="calc-input-group" style="margin-bottom:20px">
+          <label class="calc-label">Activity Level</label>
+          <select class="calc-input" id="c-activity">
+            <option value="1.2">Sedentary (desk job, no exercise)</option>
+            <option value="1.375">Lightly Active (1-3 days/week)</option>
+            <option value="1.55" selected>Moderately Active (3-5 days/week)</option>
+            <option value="1.725">Very Active (6-7 days/week)</option>
+            <option value="1.9">Extremely Active (athlete/physical job)</option>
+          </select>
+        </div>
+        <button class="calc-btn" onclick="calculateCalories()">Calculate My Calories →</button>
+      </div>
+      <div class="fade-right">
+        <div id="calc-placeholder" style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:400px;border:1px dashed var(--glass-border);border-radius:4px;gap:20px">
+          <div style="font-size:60px;opacity:0.3">🔢</div>
+          <p style="font-size:14px;color:var(--muted);text-align:center;font-family:var(--font-a);font-weight:300">Fill in your details and click<br>Calculate to see your results</p>
+        </div>
+        <div class="calc-results" id="calc-results">
+          <h3 class="calc-result-title">Your Calorie Targets</h3>
+          <div class="result-cards">
+            <div class="result-card maintenance">
+              <div>
+                <div class="result-card-label">Maintain Current Weight</div>
+                <div class="result-bar"><div class="result-bar-fill" id="bar-maintain"></div></div>
+              </div>
+              <div class="result-card-value" id="res-maintain">—<span>kcal</span></div>
+            </div>
+            <div class="result-card loss">
+              <div>
+                <div class="result-card-label">Weight Loss (500 cal deficit)</div>
+                <div class="result-bar"><div class="result-bar-fill" id="bar-loss" style="background:#4CAF50"></div></div>
+              </div>
+              <div class="result-card-value" id="res-loss">—<span>kcal</span></div>
+            </div>
+            <div class="result-card gain">
+              <div>
+                <div class="result-card-label">Muscle Gain (300 cal surplus)</div>
+                <div class="result-bar"><div class="result-bar-fill" id="bar-gain"></div></div>
+              </div>
+              <div class="result-card-value" id="res-gain">—<span>kcal</span></div>
+            </div>
+          </div>
+          <div style="margin-top:24px;padding:20px;background:var(--red-glow);border:1px solid rgba(255,209,0,0.2);border-radius:2px">
+            <p style="font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--red);margin-bottom:8px">BMI & Protein Target</p>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+              <div>
+                <p style="font-size:11px;color:var(--muted)">Your BMI</p>
+                <p style="font-family:var(--font-d);font-size:32px;color:var(--white)" id="res-bmi">—</p>
+                <p style="font-size:12px;color:var(--red)" id="res-bmi-status"></p>
+              </div>
+              <div>
+                <p style="font-size:11px;color:var(--muted)">Daily Protein</p>
+                <p style="font-family:var(--font-d);font-size:32px;color:var(--white)" id="res-protein">—</p>
+                <p style="font-size:12px;color:var(--muted)">grams / day</p>
+              </div>
+            </div>
+          </div>
+          <button class="red-btn" style="margin-top:24px;width:100%;justify-content:center;color:#0B0B0B" onclick="openPopup('Yearly Membership','₹7999')">Start My Transformation →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="testimonials" class="section">
+  <div class="container">
+    <div class="testi-header fade-up">
+      <p class="section-label">Member Stories</p>
+      <h2 class="section-title">What Our<br><span>Members Say</span></h2>
+    </div>
+  </div>
+  <div class="testi-track-wrap">
+    <div class="testi-track" id="testi-track">
+      </div>
+  </div>
+</section>
+
+
+<section id="reels" class="section">
+  <div class="container">
+    <div class="reels-header fade-up">
+      <p class="section-label">In Action</p>
+      <h2 class="section-title">Workout <span>Reels</span></h2>
+      <p class="section-sub">Real workouts. Real members. Real results. Swipe through our training videos and get inspired.</p>
+    </div>
+  </div>
+
+  <div class="reels-scroll-wrap">
+    <button class="reels-nav reels-nav-prev" onclick="scrollReels(-1)" aria-label="Previous">←</button>
+    <button class="reels-nav reels-nav-next" onclick="scrollReels(1)" aria-label="Next">→</button>
+
+    <div class="reels-track-outer" id="reels-track-outer">
+      <div class="reels-track" id="reels-track">
+
+        <div class="reel-card" onclick="openReel(0)">
+          <video class="reel-video" muted autoplay loop playsinline preload="auto" data-src="v0" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"></video>
+          <div class="reel-overlay"></div>
+          <div class="reel-play-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#0B0B0B"><polygon points="5,3 19,12 5,21"/></svg>
+          </div>
+          <div class="reel-info">
+            <div class="reel-tag-row"><span class="reel-tag">Workout</span></div>
+            <div class="reel-title">Fat2Fit Superfitness</div>
+            <div class="reel-meta">Coach Sathya · Fat2Fit</div>
+          </div>
+        </div>
+
+        <div class="reel-card" onclick="openReel(1)">
+          <video class="reel-video" muted autoplay loop playsinline preload="auto" data-src="v1" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"></video>
+          <div class="reel-overlay"></div>
+          <div class="reel-play-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#0B0B0B"><polygon points="5,3 19,12 5,21"/></svg>
+          </div>
+          <div class="reel-info">
+            <div class="reel-tag-row"><span class="reel-tag">HIIT</span></div>
+            <div class="reel-title">Fat2Fit Superfitness 2</div>
+            <div class="reel-meta">Fat2Fit Gym · Bangalore</div>
+          </div>
+        </div>
+
+        <div class="reel-card" onclick="openReel(2)">
+          <video class="reel-video" muted autoplay loop playsinline preload="auto" data-src="v2" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"></video>
+          <div class="reel-overlay"></div>
+          <div class="reel-play-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#0B0B0B"><polygon points="5,3 19,12 5,21"/></svg>
+          </div>
+          <div class="reel-info">
+            <div class="reel-tag-row"><span class="reel-tag">Strength</span></div>
+            <div class="reel-title">Fat2Fit Superfitness 3</div>
+            <div class="reel-meta">Fat2Fit Gym · Bangalore</div>
+          </div>
+        </div>
+
+        <div class="reel-card" onclick="openReel(3)">
+          <video class="reel-video" muted autoplay loop playsinline preload="auto" data-src="v3" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"></video>
+          <div class="reel-overlay"></div>
+          <div class="reel-play-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#0B0B0B"><polygon points="5,3 19,12 5,21"/></svg>
+          </div>
+          <div class="reel-info">
+            <div class="reel-tag-row"><span class="reel-tag">Power</span></div>
+            <div class="reel-title">Fat2Fit Superfitness 4</div>
+            <div class="reel-meta">Fat2Fit Gym · Bangalore</div>
+          </div>
+        </div>
+
+        <div class="reel-card" onclick="openReel(4)">
+          <video class="reel-video" muted autoplay loop playsinline preload="auto" data-src="v4" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"></video>
+          <div class="reel-overlay"></div>
+          <div class="reel-play-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#0B0B0B"><polygon points="5,3 19,12 5,21"/></svg>
+          </div>
+          <div class="reel-info">
+            <div class="reel-tag-row"><span class="reel-tag">Legs</span></div>
+            <div class="reel-title">Leg Day Workout</div>
+            <div class="reel-meta">Fat2Fit Gym · Bangalore</div>
+          </div>
+        </div>
+
+        <div class="reel-card" onclick="openReel(5)">
+          <video class="reel-video" muted autoplay loop playsinline preload="auto" data-src="v5" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"></video>
+          <div class="reel-overlay"></div>
+          <div class="reel-play-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="#0B0B0B"><polygon points="5,3 19,12 5,21"/></svg></div>
+          <div class="reel-info">
+            <div class="reel-tag-row"><span class="reel-tag">Cardio</span></div>
+            <div class="reel-title">Superfitness Vol.5</div>
+            <div class="reel-meta">Fat2Fit Gym · Bangalore</div>
+          </div>
+        </div>
+        <div class="reel-card" onclick="openReel(6)">
+          <video class="reel-video" muted autoplay loop playsinline preload="auto" data-src="v6" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"></video>
+          <div class="reel-overlay"></div>
+          <div class="reel-play-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="#0B0B0B"><polygon points="5,3 19,12 5,21"/></svg></div>
+          <div class="reel-info">
+            <div class="reel-tag-row"><span class="reel-tag">Muscle</span></div>
+            <div class="reel-title">Superfitness Vol.6</div>
+            <div class="reel-meta">Fat2Fit Gym · Bangalore</div>
+          </div>
+        </div>
+        <div class="reel-card" onclick="openReel(7)">
+          <video class="reel-video" muted autoplay loop playsinline preload="auto" data-src="v7" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"></video>
+          <div class="reel-overlay"></div>
+          <div class="reel-play-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="#0B0B0B"><polygon points="5,3 19,12 5,21"/></svg></div>
+          <div class="reel-info">
+            <div class="reel-tag-row"><span class="reel-tag">Endurance</span></div>
+            <div class="reel-title">Superfitness Vol.7</div>
+            <div class="reel-meta">Fat2Fit Gym · Bangalore</div>
+          </div>
+        </div>
+        <div class="reel-card" onclick="openReel(8)">
+          <video class="reel-video" muted autoplay loop playsinline preload="auto" data-src="v8" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"></video>
+          <div class="reel-overlay"></div>
+          <div class="reel-play-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="#0B0B0B"><polygon points="5,3 19,12 5,21"/></svg></div>
+          <div class="reel-info">
+            <div class="reel-tag-row"><span class="reel-tag">Motivation</span></div>
+            <div class="reel-title">RCB Fan Special 🏏</div>
+            <div class="reel-meta">Fat2Fit Gym · Bangalore</div>
+          </div>
+        </div>
+        <div class="reel-card" onclick="openReel(9)">
+          <video class="reel-video" muted autoplay loop playsinline preload="auto" data-src="v9" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"></video>
+          <div class="reel-overlay"></div>
+          <div class="reel-play-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="#0B0B0B"><polygon points="5,3 19,12 5,21"/></svg></div>
+          <div class="reel-info">
+            <div class="reel-tag-row"><span class="reel-tag">Transform</span></div>
+            <div class="reel-title">Fat2Fit Story</div>
+            <div class="reel-meta">Coach Sathya · Fat2Fit</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="reels-dots" id="reels-dots"></div>
+  </div>
+
+  <div class="container">
+    <div class="reels-upload-cta fade-up">
+      <a href="https://instagram.com/fat2fit.2018" target="_blank" class="red-btn" style="color:#0B0B0B">Watch on Instagram ↗</a>
+      <a href="https://wa.me/917760005821?text=Hi%2C%20I%20want%20to%20join%20Fat2Fit%20Gym!" target="_blank" class="outline-btn" style="border-color:rgba(0,0,0,0.2);color:#111">Join & Train With Us →</a>
+    </div>
+    <p class="reels-upload-note fade-up">Follow <strong>@fat2fit.2018</strong> on Instagram for daily workout reels, tips & transformation stories.</p>
+  </div>
+</section>
+
+<div id="reel-modal">
+  <div class="reel-modal-inner">
+    <button class="reel-modal-close" onclick="closeReel()">✕</button>
+    <video class="reel-modal-video" id="reel-modal-video" controls playsinline autoplay loop>
+      <source src="" type="video/mp4">
+      Your browser does not support video.
+    </video>
+    <div id="reel-modal-placeholder" style="width:100%;aspect-ratio:9/16;border-radius:12px;background:#111;display:none;flex-direction:column;align-items:center;justify-content:center;gap:16px">
+      <div style="font-size:64px" id="reel-modal-emoji">🏋️</div>
+      <p style="font-family:var(--font-b);font-size:15px;color:#fff;text-align:center;padding:0 24px">Replace this with your actual workout video file</p>
+      <p style="font-size:12px;color:#888;text-align:center;padding:0 32px">Supported: MP4, WebM, MOV · Recommended ratio: 9:16 (vertical)</p>
+    </div>
+  </div>
+</div>
+
+<section id="instagram" class="section" style="padding-top:0">
+  <div class="container">
+    <div class="insta-header fade-up">
+      <p class="section-label">Social</p>
+      <h2 class="section-title">Follow Our<br><span>Fitness Journey</span></h2>
+      <a href="https://instagram.com/fat2fit.2018" target="_blank" class="insta-handle">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        @fat2fit.2018
+      </a>
+    </div>
+    <div class="insta-grid">
+      <div class="insta-item"><div class="insta-placeholder"><div class="insta-placeholder-icon">🏋️</div></div><div class="insta-overlay">▶</div></div>
+      <div class="insta-item"><div class="insta-placeholder"><div class="insta-placeholder-icon">🔥</div></div><div class="insta-overlay">▶</div></div>
+      <div class="insta-item"><div class="insta-placeholder"><div class="insta-placeholder-icon">💪</div></div><div class="insta-overlay">▶</div></div>
+      <div class="insta-item"><div class="insta-placeholder"><div class="insta-placeholder-icon">🏃</div></div><div class="insta-overlay">▶</div></div>
+      <div class="insta-item"><div class="insta-placeholder"><div class="insta-placeholder-icon">🥗</div></div><div class="insta-overlay">▶</div></div>
+      <div class="insta-item"><div class="insta-placeholder"><div class="insta-placeholder-icon">🧘</div></div><div class="insta-overlay">▶</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="visit" class="section">
+  <div class="container">
+    <div class="visit-grid">
+      <div class="fade-left">
+        <p class="section-label">Find Us</p>
+        <h2 class="section-title">Visit<br><span>Our Gym</span></h2>
+        <p style="font-family:var(--font-a);font-size:14px;font-weight:300;color:var(--light-text);line-height:1.9;margin:20px 0">We're located in the heart of Yeswanthpur, Bangalore. Easy to reach, impossible to leave without a great workout.</p>
+
+        <div class="contact-detail">
+          <div class="contact-icon">📍</div>
+          <div>
+            <div class="contact-detail-label">Address</div>
+            <div class="contact-detail-value">VNR Complex, 2nd Floor, 1st Yeshwanthpur<br>2nd Main Rd, Near Priyadarshini Hotel<br>Yeswanthpur, Bengaluru 560022</div>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-icon">📞</div>
+          <div>
+            <div class="contact-detail-label">Phone / WhatsApp</div>
+            <div class="contact-detail-value"><a href="tel:+917760005821" style="color:#111111">+91 77600 05821</a></div>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-icon">📸</div>
+          <div>
+            <div class="contact-detail-label">Instagram</div>
+            <div class="contact-detail-value"><a href="https://instagram.com/fat2fit.2018" target="_blank" style="color:var(--red)">@fat2fit.2018</a></div>
+          </div>
+        </div>
+
+        <h3 style="font-family:var(--font-d);font-size:28px;letter-spacing:2px;margin:32px 0 16px">Gym Timings</h3>
+        <div class="timings-grid">
+          <div class="timing-card">
+            <div class="timing-session">Morning Session</div>
+            <div class="timing-label">Mon — Sat</div>
+            <div class="timing-hours">5:00 AM – 10:30 AM</div>
+          </div>
+          <div class="timing-card">
+            <div class="timing-session">Evening Session</div>
+            <div class="timing-label">Mon — Sat</div>
+            <div class="timing-hours">5:00 PM – 10:00 PM</div>
+          </div>
+        </div>
+        <div class="timing-closed">
+          <div class="timing-closed-dot"></div>
+          <p class="timing-closed-text"><span class="timing-closed-day">Sunday</span> — Gym is closed. Rest. Recover. Come back stronger.</p>
+        </div>
+        <a href="https://share.google/O7Tp7n17BpqkoYDy4" target="_blank" class="red-btn">Get Directions ↗</a>
+      </div>
+      <div class="fade-right">
+        <div class="map-wrap">
+          <iframe src="https://maps.google.com/maps?q=VNR+Complex+2nd+Floor+1st+Yeshwanthpur+2nd+Main+Rd+Near+Priyadarshini+Hotel+Yeswanthpur+Bengaluru+Karnataka+560022&output=embed" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Fat2Fit Gym Location"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section" style="background:var(--dark)">
+  <div class="container">
+    <div class="contact-wrap">
+      <div class="fade-left">
+        <p class="section-label">Get In Touch</p>
+        <h2 class="section-title">Let's Start<br><span>Your Journey</span></h2>
+        <p>Have questions? Want to know which programme is right for you? Drop us a message and our expert team will get back to you within hours.</p>
+        <a href="https://wa.me/917760005821?text=Hi%20Fat2Fit%20Gym%2C%20I%27d%20like%20to%20know%20more%20about%20membership." target="_blank" class="whatsapp-btn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          WhatsApp Us
+        </a>
+      </div>
+      <div class="fade-right">
+        <div class="contact-form-card">
+          <div id="contact-form-body">
+            <div class="form-group contact-form">
+              <label class="form-label">Your Name</label>
+              <input type="text" class="form-input" id="cf-name" placeholder="Arjun Sharma">
+            </div>
+            <div class="form-group contact-form">
+              <label class="form-label">Phone Number</label>
+              <input type="tel" class="form-input" id="cf-phone" placeholder="+91 98765 43210">
+            </div>
+            <div class="form-group contact-form">
+              <label class="form-label">Fitness Goal</label>
+              <select class="form-input" id="cf-goal">
+                <option value="">Select your goal</option>
+                <option>Weight Loss</option>
+                <option>Muscle Building</option>
+                <option>General Fitness</option>
+                <option>Strength Training</option>
+                <option>Personal Training</option>
+              </select>
+            </div>
+            <div class="form-group contact-form">
+              <label class="form-label">Message</label>
+              <textarea class="form-input" id="cf-message" rows="4" placeholder="Tell us about your fitness goals..." style="resize:vertical;color:#111111"></textarea>
+            </div>
+            <button class="submit-btn contact-form" onclick="submitContactForm()">Send Message →</button>
+          </div>
+          <div class="form-success" id="contact-success">
+            <div style="font-size:48px;margin-bottom:16px">✅</div>
+            <h3 style="font-family:var(--font-d);font-size:28px;letter-spacing:2px;margin-bottom:12px;color:#111111">Message Sent!</h3>
+            <p style="font-family:var(--font-a);font-size:14px;font-weight:300;color:#555555">We'll get back to you within a few hours. Ready to transform?</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="nav-logo">FAT<span>2</span>FIT</span>
+        <p>Bangalore's result-driven unisex fitness community. 10+ years of transforming lives through discipline, training, and science-backed nutrition.</p>
+        <div class="footer-social">
+          <a href="https://instagram.com/fat2fit.2018" target="_blank" class="social-icon" title="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a href="https://wa.me/917760005821" target="_blank" class="social-icon" title="WhatsApp">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          </a>
+          <a href="tel:+917760005821" class="social-icon" title="Call">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#transformations">Results</a></li>
+          <li><a href="#plans">Membership</a></li>
+          <li><a href="#calculator">Calorie Calc</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Programs</h4>
+        <ul class="footer-links">
+          <li><a href="#services">Weight Loss</a></li>
+          <li><a href="#services">Muscle Building</a></li>
+          <li><a href="#services">Personal Training</a></li>
+          <li><a href="#services">Group Classes</a></li>
+          <li><a href="#services">Nutrition</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Timings</h4>
+        <ul class="footer-links">
+          <li><a href="#visit">Mon–Sat Morning</a></li>
+          <li><a href="#visit">5:00 AM – 10:30 AM</a></li>
+          <li><a href="#visit">Mon–Sat Evening</a></li>
+          <li><a href="#visit">5:00 PM – 10:00 PM</a></li>
+          <li style="color:var(--red);font-size:13px;padding-top:4px">Sunday: Closed</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2025 Fat2Fit Gym, Bangalore. Made with <span class="footer-heart">♥</span> for fitness.</p>
+      <p class="footer-tagline">TRANSFORM YOUR BODY</p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
